@@ -1,0 +1,22 @@
+# deps
+/node_modules
+
+# next
+/.next/
+/out/
+
+# env
+.env
+.env.local
+.env.production
+
+# misc
+.DS_Store
+*.pem
+*.log
+
+# turbo
+.turbo
+
+# drizzle (keep migrations, ignore meta)
+/drizzle/meta
